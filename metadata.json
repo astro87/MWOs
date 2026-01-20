@@ -1,0 +1,7 @@
+{
+  "name": "MWOs",
+  "description": "A travel-focused social app that groups travelers into temporary 'Pods' based on their journey intents, featuring resume-style profiles, XP-based gamification, and ephemeral chat sessions.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
